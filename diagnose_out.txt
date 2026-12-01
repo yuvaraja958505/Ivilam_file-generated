@@ -1,0 +1,6 @@
+Original URL: https://drive.google.com/file/d/1xkBO0Ofcna98Xnw8IwiWYoxekIfXRIFc/view?usp=sharing
+Download URL: https://drive.google.com/uc?export=download&id=1xkBO0Ofcna98Xnw8IwiWYoxekIfXRIFc
+Final Content-Type Header: image/jpeg
+Response Length: 3625872 bytes
+Finfo MIME: image/jpeg
+First 10 Bytes (HEX): ffd8ffe000104a464946
